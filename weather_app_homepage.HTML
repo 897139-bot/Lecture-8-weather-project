@@ -1,0 +1,107 @@
+<!DOCTYPEhtml>
+<html>
+    <head>
+        <title>My Weather App Homepage</title>
+        <style>
+            *{
+                box-sizing: border-box;
+                font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
+            }
+
+            body{
+                background-color:rgb(128, 128, 128);
+                background-image: radial-gradient(circle,white,2px,transparent,3px);
+                background-size: 40px,40px;
+                background-repeat: repeat;
+                background-position:top center;
+                background-attachment:fixed;
+                color:white;
+                text-align:center;
+
+            }
+            h1{
+                font-size:36px;
+                color:white;    
+            }
+            .subtitle{
+                font-size:18px;
+                color: rgb(0, 47, 128);
+            }
+
+            .weather-card{
+                width:400px;
+                border:3px solid white;
+                border-radius:20px;
+                background-image:linear-gradient(to bottom right,brown,purple);
+
+            }
+
+            .weather-icon{
+                font-size: 70px;
+                animation:floatcloud 3s infinite alternate;
+
+            }
+            #temperature{
+                font-size: 48px;
+                font-weight:bold;
+                color:blueviolet;
+            }
+            .details {
+                font-size: 18px;
+                color:white;
+            }
+            .forecast section{
+                width:600px;
+                border:3px solid white;
+                border-radius:15px;
+                background-image:radial-gradient(circle,white,blue);
+               color:pink;
+            }
+            .forecast title{
+                color:rgb(128, 60, 0)      
+            }
+            .day{
+                border:2px solid yellow;
+                font-size:17px;
+                color:orange
+            }
+            
+        </style>
+    </head>
+    <body>
+        <h1>My Weather App Homepage</h1>
+
+        <div> class ="subtitle">
+            <p>Check today's weather and plan your day better</p>
+        </div>
+
+    <div> class = "weather-card">
+        <h2>Today's Weather</h2>
+    </div>
+
+        <div>class = "weather icon" Cloud</div>
+
+        <p id ="temperature"</p>
+
+        <p> class="details">City: Brampton</p>
+        <p> class="details">Condition: Cloudy</p>
+        <p> class="details">Humidity:85%</p>
+        <P> class="details">Wind Speed: 912km/h</P>
+        
+    </div>
+
+    <h2> Weekly Forecast</h2>
+
+    <div>class = "forecast-section">
+        <h3 class ="forecast-title">Next 5 days</h3>
+
+        <h4 class ="day">Monday:Cloudy -1°</h4>
+        <h4 class ="day">Tuesday:Cloudy -2°</h4>
+        <h4 class ="day">Wednesday:Partly Cloudy:5°</h4>
+        <h4 class ="day">Thursday:Cloudy: -10°</h4>
+        <h4 class = "day">Friday:Sunny:7°</h4>   
+    </div>
+
+
+    </body>
+</html>
